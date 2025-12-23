@@ -1,0 +1,15 @@
+services:
+  ignite:
+    image: apacheignite/ignite:2.16.0
+    container_name: ignite
+    volumes:
+      - ./ignite-config.xml:/opt/ignite/apache-ignite/config/ignite-config.xml
+      - ./schema.sql:/opt/ignite/apache-ignite/schema.sql
+    command: "/opt/ignite/apache-ignite/bin/ignite.sh /opt/ignite/apache-ignite/config/ignite-config.xml"
+    ports:
+      - "10800:10800"
+      - "47100:47100"
+      - "47500:47500"
+      - "11211:11211"
+      - "2181:2181"
+      - "8080:8080"

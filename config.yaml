@@ -1,0 +1,10 @@
+ignite_db_info:
+  host: "10.34.249.64"
+  port: 10800
+  user_name: "ignite"
+  pwd: "ignite"
+
+
+
+
+

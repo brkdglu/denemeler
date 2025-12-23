@@ -1,0 +1,8 @@
+pandas
+numpy
+pyignite
+pyyaml
+darts
+requests
+psycopg2-binary
+statsforecast
